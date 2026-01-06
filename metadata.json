@@ -1,0 +1,5 @@
+{
+  "name": "Dandan Burger Group Order",
+  "description": "A collaborative group ordering system for Dandan Burger, featuring real-time order synchronization, interactive menu, and automated statistics with CSV export.",
+  "requestFramePermissions": []
+}
